@@ -1,0 +1,32 @@
+[
+  {
+    "gds_recovery_years": "3",
+    "asset_class_examples": "Tractor units and specialized manufacturing tools",
+    "primary_source": "IRS Pub 946"
+  },
+  {
+    "gds_recovery_years": "5",
+    "asset_class_examples": "Computers office machinery vehicles and R&D equipment",
+    "primary_source": "IRS Pub 946"
+  },
+  {
+    "gds_recovery_years": "7",
+    "asset_class_examples": "Office furniture fixtures and general agricultural machinery",
+    "primary_source": "IRS Pub 946"
+  },
+  {
+    "gds_recovery_years": "15",
+    "asset_class_examples": "Land improvements roads and qualified improvement property",
+    "primary_source": "IRS Pub 946"
+  },
+  {
+    "gds_recovery_years": "27.5",
+    "asset_class_examples": "Residential rental real estate structures",
+    "primary_source": "IRS Pub 946"
+  },
+  {
+    "gds_recovery_years": "39",
+    "asset_class_examples": "Nonresidential commercial real estate structures",
+    "primary_source": "IRS Pub 946"
+  }
+]

@@ -1,0 +1,6 @@
+cost_component,typical_pct_of_net_revenue_low,typical_pct_of_net_revenue_high,deducted_for
+Landed_COGS,20,35,Gross Margin
+Payment_Processing,2.4,3.2,Contribution Margin
+Pick_Pack_and_Shipping,8,16,Contribution Margin
+Returns_and_Refund_Allowance,3,10,Contribution Margin
+Paid_Acquisition_CAC,15,35,Net Contribution After Ads
